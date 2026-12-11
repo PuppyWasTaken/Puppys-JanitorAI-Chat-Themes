@@ -43,13 +43,10 @@ Extension settings page:
 
 Instant Messenger Software Theme
 ![Instant Messenger](https://file.garden/aWyedZylm2AE_XoC/Extension%20Theme%20Demos/AOLXP.png)
-
 Cyberpunk/Synth Theme
 ![Cyber Synth](https://file.garden/aWyedZylm2AE_XoC/Extension%20Theme%20Demos/CyberSynth.png)
-
 Analog Horror/Found Footage Theme
 ![Analog Horror](https://file.garden/aWyedZylm2AE_XoC/Extension%20Theme%20Demos/AnalogHorror.png)
-
 Cottagecore Theme
 ![Cottage Core](https://file.garden/aWyedZylm2AE_XoC/Extension%20Theme%20Demos/CottageCore.png)
 Text Messages Light
@@ -58,6 +55,8 @@ Text Messages Dark
 ![Text Message Dark](https://file.garden/aWyedZylm2AE_XoC/Extension%20Theme%20Demos/TxtMsgDark.png)
 Discord Server Dark
 ![Discord Dark](https://file.garden/aWyedZylm2AE_XoC/Extension%20Theme%20Demos/DiscordDark.png)
+Festive Holiday Theme
+![Festive Holiday](https://file.garden/aWyedZylm2AE_XoC/Extension%20Theme%20Demos/FestiveHoliday.png)
 
 ## License
 
