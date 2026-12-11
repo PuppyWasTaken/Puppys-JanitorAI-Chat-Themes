@@ -168,16 +168,16 @@ img[alt*="clouds"]{visibility:hidden;}
     transform:translateX(-50%);
     bottom:-8.5rem;
 }
-button[class*="switcher_"], button[aria-label="Send"], button[aria-label="Scroll to bottom"], [class*="assistantControls_"] button{
+button[class*="switcher_"], button[aria-label="Send"], button[aria-label="Scroll to bottom"], [class*="assistantControls_"] button, button[class*="thinkingTrigger_"]{
     background: #556f3069!important;
     border: 2px dotted #eff3be!important;
     border-radius: 20px!important;
 }
 button[class*="switcher_"] img{border-radius:50%!important;}
 button[class*="switcher_"] span{font-family:'Josefin Slab';color:#eff3be;}
-button[aria-label="Send"]{
-    position:relative;
-    right:1rem;
+[class*="controlsRight_"]{
+	position:relative;
+	right:1rem;
 }
 [class*="trailing_"]{
 	display:none;
@@ -188,6 +188,9 @@ button[aria-label="Send"]{
 }
 
 /* universal chat styling */
+
+
+
 [class*="messageControls_"], [class*="messageFooter_"] {
     top: unset;
     bottom: 0;

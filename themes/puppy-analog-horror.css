@@ -528,7 +528,22 @@ button[class*="_stopButton_"]::before {
 	color:#a5a09b;
 	font-family:Arial, Helvetica, sans-serif;
 }
-
+button[class*="thinkingTrigger_"]{
+	position: absolute;
+    top: -1.5rem;
+    left: 4.5rem;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 1px solid rgb(165, 160, 155);
+    color: rgb(165, 160, 155);
+    font-size: 10px;
+    font-weight: bold;
+    padding: 0px 3px;
+    border-radius: 2px;
+    gap: unset;
+    height: auto;
+    text-transform: uppercase;
+    max-height: 1.05rem;
+}
 
 [class*="controlsRow_"]::before {
     content: 'VHS HQ';

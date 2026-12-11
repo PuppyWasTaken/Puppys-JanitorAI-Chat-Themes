@@ -152,6 +152,9 @@ div:has(>[class*="desktopBackBtn_"]){order:1;}
 [class*="controlsRight_"], div:has(>[aria-label="Send"]){
 	order:3;
 }
+[class*="thinkingTrigger_"]{
+	color:#000!important;
+}
 
 /* universal chat styling */
 [class*="disclaimer_"]{

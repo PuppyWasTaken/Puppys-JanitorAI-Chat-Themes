@@ -15,6 +15,7 @@
   const OVERRIDE_STYLE_ID = "jc-user-overrides";
   const CURSOR_ASSET_ROOT = "https://file.garden/aWyedZylm2AE_XoC/Extension%20Assets/";
   const CURSOR_ASSET_FILES = [
+    "holidaycursor.png",
     "puppyanalogcursor.png",
     "puppycottagecursor.png",
     "puppycybercusor.png",

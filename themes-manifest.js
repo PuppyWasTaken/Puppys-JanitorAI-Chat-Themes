@@ -82,6 +82,11 @@ const THEMES = [
     id: "puppy-discord-dark",
     name: "Discord Dark",
     file: "themes/puppy-discord-dark.css"
+  },
+  {
+    id: "puppy-festive-holiday",
+    name: "Festive Holiday",
+    file: "themes/puppy-festive-holiday.css"
   }
 ];
 

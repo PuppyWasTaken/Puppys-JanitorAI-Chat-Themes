@@ -397,7 +397,7 @@ img[class*="messageAvatarImage_"]{
     padding-bottom:2rem;
 }
 [class*="messageFooterActions_"]{margin:unset;}
-button[class*="controlPanelButton_"], button[class*="footerActionButton_"], button[class*="sendButton_"], button[aria-label="Commands"], button[class*="stopButton_"], button[class*="scrollToBottomButton_"], button[class*="botChoiceButton_"], button[class*="editPanelButton_"], [aria-label="Close modal"] button, [class*="assistantControls_"] button{
+button[class*="controlPanelButton_"], button[class*="footerActionButton_"], button[class*="sendButton_"], button[aria-label="Commands"], button[class*="stopButton_"], button[class*="scrollToBottomButton_"], button[class*="botChoiceButton_"], button[class*="editPanelButton_"], [aria-label="Close modal"] button, [class*="assistantControls_"] button, button[class*="thinkingTrigger_"]{
     min-width: 75px;
     min-height: 23px;
     width: 75px !important;
@@ -411,6 +411,9 @@ button[class*="controlPanelButton_"], button[class*="footerActionButton_"], butt
     border: 1px solid rgb(0, 60, 116) !important;
     background: linear-gradient(rgb(255, 255, 255), rgb(236, 235, 229) 86%, rgb(216, 208, 196)) !important;
     box-shadow: none;
+}
+button[class*="thinkingTrigger_"]{
+	color:#000!important;
 }
 :is(button[class*="controlPanelButton_"], button[class*="footerActionButton_"], button[class*="scrollToBottomButton_"]) svg{color:#000!important;}
 [class*="controlPanel_"]{gap: .125rem;}

@@ -46,6 +46,9 @@ body.manage-page .radio-label {
 #cursor-size:disabled {
   opacity: 0.55;
 }
+
+/* Text backgrounds: label + status + picker + None/Reset. Wraps so the
+   two buttons drop under the label on narrow windows. */
 body.manage-page .bg-row {
   flex-wrap: wrap;
 }
