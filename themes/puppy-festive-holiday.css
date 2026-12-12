@@ -653,6 +653,11 @@ button[class*="scrollToBottomButton_"] svg{
     [class*="messageBody_"] blockquote{
         border-right:2px solid #a8222b;
     }
+	[class*="messageControls_"] {
+    top: 8rem;
+    left: 2.5rem;
+    right: unset;
+    }
 }
 
 /* menu and pop ups */
